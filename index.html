@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez une histoire en 22 parties sur Drama et vidéo IA.">
+  <title>Drama et vidéo IA</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero__glow"></div>
+      <div class="hero__content">
+        <span class="eyebrow">Une histoire originale</span>
+        <h1>Drama et<br><em>vidéo IA</em></h1>
+        <p>Une aventure intense en 22 parties.<br>Découvrez les 4 premiers épisodes gratuitement.</p>
+        <a class="button button--primary" href="#episodes">Commencer l’histoire</a>
+      </div>
+      <div class="hero__mark" aria-hidden="true">
+        <span>22</span>
+        <small>parties</small>
+      </div>
+    </header>
+
+    <section class="episodes" id="episodes">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Sommaire</span>
+          <h2>L’histoire complète</h2>
+        </div>
+        <p><strong>4 parties gratuites</strong><br>18 parties réservées aux abonnés</p>
+      </div>
+
+      <div class="episode-grid" id="episodeGrid"></div>
+    </section>
+
+    <section class="access" id="acces">
+      <div class="access__heading">
+        <span class="eyebrow eyebrow--light">Accès premium</span>
+        <h2>Débloquer les parties 5 à 22</h2>
+        <p>Choisis une durée, puis contacte-nous sur WhatsApp pour recevoir ton accès.</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan">
+          <div>
+            <span class="plan__duration">1 semaine</span>
+            <strong class="plan__price">1 500 <small>FCFA</small></strong>
+          </div>
+          <a class="button button--dark" href="https://wa.me/2250500975556?text=Bonjour%2C%20je%20veux%20l%27acc%C3%A8s%201%20semaine%20%281500%20FCFA%29%20aux%20parties%205%20%C3%A0%2022." target="_blank" rel="noopener">Choisir</a>
+        </article>
+
+        <article class="plan plan--featured">
+          <span class="plan__badge">Le plus populaire</span>
+          <div>
+            <span class="plan__duration">1 mois</span>
+            <strong class="plan__price">2 500 <small>FCFA</small></strong>
+          </div>
+          <a class="button button--primary" href="https://wa.me/2250500975556?text=Bonjour%2C%20je%20veux%20l%27acc%C3%A8s%201%20mois%20%282500%20FCFA%29%20aux%20parties%205%20%C3%A0%2022." target="_blank" rel="noopener">Choisir</a>
+        </article>
+      </div>
+
+      <div class="code-access">
+        <button type="button" id="codeToggle" aria-expanded="false" aria-controls="codeForm">J’ai un code d’accès</button>
+        <form id="codeForm" class="code-form" hidden>
+          <label for="accessCode">Code d’accès</label>
+          <div class="code-form__row">
+            <input id="accessCode" name="code" type="text" autocomplete="off" placeholder="Ex. ABCD-1234">
+            <button type="submit">Envoyer</button>
+          </div>
+          <p id="codeMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Drama et vidéo IA</p>
+  </footer>
+
+  <dialog id="episodeDialog">
+    <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+    <span class="eyebrow" id="dialogEyebrow"></span>
+    <h2 id="dialogTitle"></h2>
+    <p id="dialogText"></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
